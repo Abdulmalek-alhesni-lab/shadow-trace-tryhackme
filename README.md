@@ -118,16 +118,8 @@ From the same alert we can see that it is saved to test.txt
 
 <img width="1100" height="410" alt="image" src="https://github.com/user-attachments/assets/f990c147-e467-4598-93d2-7a2f935dd990" />
 
-## Original Source and Attribution
-
-Original Author: Corlis
-
-Original Documentation: https://medium.com/@corlissS/tryhackme-shadow-trace-thm-ede32f73fb76
-
 ## Attribution
-
 A huge credit to Corlis for creating the original documentation featured in this repository!
-
-I have completed this learning path myself and am sharing these materials here as evidence of my course completion and to track my personal learning journey.
-
-Thanks for reading.
+I have completed this learning path myself and am sharing these materials here as evidence
+of my course completion and to track my personal learning journey.
+Thanks for reading
